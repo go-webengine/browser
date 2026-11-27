@@ -1,0 +1,73 @@
+# Copyright (c) the go-webengine/browser authors.
+#
+# SPDX-License-Identifier: BSD-3-Clause
+#
+# Pure-Go CI: everything builds and tests with CGO_ENABLED=0 (no C toolchain
+# anywhere, including the macOS backend: go-widgets/window's Cocoa back-end
+# is pure Go via go-macos/objc over purego). The `test` job builds, vets and
+# tests on Linux; there is no display to open a real window against in CI,
+# but the app's logic (tab bookkeeping, session wiring, chrome sync) is
+# exercised through the fake-session interface regardless of which
+# window.Backend would ultimately run it. The `cross-build` job cross-
+# compiles for all six of Go's 64-bit linux targets, proving the dependency
+# graph builds CGO-free everywhere, not just on the developer's own arch.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CGO_ENABLED: "0"
+
+jobs:
+  test:
+    name: build · vet · test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+          check-latest: true
+      - name: Build
+        run: go build ./...
+      - name: Vet
+        run: go vet ./...
+      - name: gofmt
+        run: |
+          set -eu
+          out="$(gofmt -l .)"
+          if [ -n "$out" ]; then
+            echo "$out"
+            exit 1
+          fi
+      - name: Test
+        run: go test ./...
+      - name: Test (race)
+        run: go test -race ./...
+
+  cross-build:
+    name: cross-build ${{ matrix.goarch }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        goarch: [amd64, arm64, riscv64, loong64, ppc64le, s390x]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+          check-latest: true
+      - name: Build for linux/${{ matrix.goarch }}
+        env:
+          GOOS: linux
+          GOARCH: ${{ matrix.goarch }}
+        run: go build ./...

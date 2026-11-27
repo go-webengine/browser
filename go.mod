@@ -1,0 +1,69 @@
+module github.com/go-webengine/browser
+
+go 1.27.4
+
+require (
+	github.com/andybalholm/brotli v1.3.0 // indirect
+	github.com/breml/rootcerts v0.3.7 // indirect
+	github.com/coder/websocket v1.8.15 // indirect
+	github.com/dlclark/regexp2/v2 v2.5.2 // indirect
+	github.com/dop251/goja v0.0.0-20260926152631-39ec2650adc9 // indirect
+	github.com/dsnet/compress v0.0.2-0.20230904184137-39efe44ab707 // indirect
+	github.com/ebitengine/purego v0.11.3 // indirect
+	github.com/evanw/esbuild v0.28.2 // indirect
+	github.com/go-browserhttp/browserhttp v0.2.0 // indirect
+	github.com/go-crdt/crdt v0.59.0 // indirect
+	github.com/go-freedesktop/x11 v0.3.0 // indirect
+	github.com/go-gfx/gfx v0.42.0 // indirect
+	github.com/go-gfx/gpu2d v0.11.0 // indirect
+	github.com/go-gfx/oksvg v0.2.0 // indirect
+	github.com/go-gfx/vulkan v0.2.1 // indirect
+	github.com/go-gtk/gtk4 v0.16.0 // indirect
+	github.com/go-images/gif v0.2.0 // indirect
+	github.com/go-images/images v0.3.0 // indirect
+	github.com/go-images/jpeg v0.3.0 // indirect
+	github.com/go-images/jpeg2000 v0.14.0 // indirect
+	github.com/go-images/png v0.2.0 // indirect
+	github.com/go-macos/appkit v0.10.0 // indirect
+	github.com/go-macos/metal v0.6.0 // indirect
+	github.com/go-macos/objc v0.13.0 // indirect
+	github.com/go-mswin/d3d11 v0.3.0 // indirect
+	github.com/go-mswin/win32 v0.8.0 // indirect
+	github.com/go-opentype/fonts v0.14.0 // indirect
+	github.com/go-opentype/opentype v0.20.0 // indirect
+	github.com/go-opentype/shape v0.7.0 // indirect
+	github.com/go-richdoc/richdoc v0.7.0 // indirect
+	github.com/go-simd/boxfilter v0.2.0 // indirect
+	github.com/go-simd/floats v0.42.0 // indirect
+	github.com/go-simd/highway v0.0.14 // indirect
+	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
+	github.com/go-typeset/bidi v0.3.1 // indirect
+	github.com/go-webengine/browserproxy v0.3.0 // indirect
+	github.com/go-webengine/engine v0.18.1 // indirect
+	github.com/go-webengine/esbuildsandbox v0.1.0 // indirect
+	github.com/go-widgets/android v0.16.0 // indirect
+	github.com/go-widgets/gpupainter v0.4.0 // indirect
+	github.com/go-widgets/mvvm v0.15.0 // indirect
+	github.com/go-widgets/painter v0.21.0 // indirect
+	github.com/go-widgets/textinput v0.1.1 // indirect
+	github.com/go-widgets/toolkit v0.407.0 // indirect
+	github.com/go-widgets/tray v0.17.0 // indirect
+	github.com/go-widgets/vcs v0.1.0 // indirect
+	github.com/go-widgets/webcanvas v0.14.1 // indirect
+	github.com/go-widgets/window v0.110.2 // indirect
+	github.com/godbus/dbus/v5 v5.2.4 // indirect
+	github.com/google/pprof v0.0.0-20240727154555-813a5fbdbec8 // indirect
+	github.com/grpc-transports/websocket v0.4.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
+	github.com/refraction-networking/utls v1.8.2 // indirect
+	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
+	github.com/tannevaled/gobig2 v0.2.0 // indirect
+	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/image v0.48.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
+	google.golang.org/grpc v1.86.0-dev // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
+)
