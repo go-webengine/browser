@@ -51,6 +51,11 @@ jobs:
       - name: Test
         run: go test ./...
       - name: Test (race)
+        # The race detector itself needs cgo; this does not affect the
+        # CGO_ENABLED=0 claim above, which is about the shipped build, not
+        # about this test-only tool.
+        env:
+          CGO_ENABLED: "1"
         run: go test -race ./...
 
   cross-build:
