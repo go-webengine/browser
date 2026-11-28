@@ -76,12 +76,16 @@ func newApp(backend window.Backend) *App {
 
 	a.deck = &tabDeck{app: a}
 
+	// addTab must run before the deck is wired into the tree: AddFlex below
+	// lays the new child out immediately, which calls tabDeck.SetBounds ->
+	// activeWidget -> activeTab while a.tabs is still being built. Opening
+	// the first tab first means there is always at least one by then.
+	a.addTab("https://example.com")
+
 	vbox := toolkit.NewVBox()
 	vbox.AddFixed(a.tabsRow, 36)
 	vbox.AddFlex(a.deck, 1)
 	a.root = &rootShim{VBox: vbox, app: a}
-
-	a.addTab("https://example.com")
 
 	return a
 }

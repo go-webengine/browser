@@ -19,8 +19,12 @@ import (
 // the test binary.
 var osExit = os.Exit
 
+// windowOpen is window.Open as a variable, so a test can exercise the
+// "no display" error path without a real one.
+var windowOpen = window.Open
+
 func main() {
-	backend, err := window.Open(window.Config{
+	backend, err := windowOpen(window.Config{
 		Title:  "Browser",
 		Width:  1200,
 		Height: 800,
