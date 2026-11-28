@@ -3,6 +3,14 @@ module github.com/go-webengine/browser
 go 1.27.4
 
 require (
+	github.com/go-webengine/browserproxy v0.3.0
+	github.com/go-widgets/mvvm v0.15.0
+	github.com/go-widgets/painter v0.21.0
+	github.com/go-widgets/toolkit v0.407.0
+	github.com/go-widgets/window v0.110.2
+)
+
+require (
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/breml/rootcerts v0.3.7 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
@@ -38,19 +46,14 @@ require (
 	github.com/go-simd/highway v0.0.14 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/go-typeset/bidi v0.3.1 // indirect
-	github.com/go-webengine/browserproxy v0.3.0 // indirect
 	github.com/go-webengine/engine v0.18.1 // indirect
 	github.com/go-webengine/esbuildsandbox v0.1.0 // indirect
 	github.com/go-widgets/android v0.16.0 // indirect
 	github.com/go-widgets/gpupainter v0.4.0 // indirect
-	github.com/go-widgets/mvvm v0.15.0 // indirect
-	github.com/go-widgets/painter v0.21.0 // indirect
 	github.com/go-widgets/textinput v0.1.1 // indirect
-	github.com/go-widgets/toolkit v0.407.0 // indirect
 	github.com/go-widgets/tray v0.17.0 // indirect
 	github.com/go-widgets/vcs v0.1.0 // indirect
 	github.com/go-widgets/webcanvas v0.14.1 // indirect
-	github.com/go-widgets/window v0.110.2 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
 	github.com/google/pprof v0.0.0-20240727154555-813a5fbdbec8 // indirect
 	github.com/grpc-transports/websocket v0.4.0 // indirect
