@@ -1,0 +1,58 @@
+name: vuln
+
+# Daily govulncheck, judged by vulngate (go-fleettools), modelled on
+# go-webengine/browserproxy's own vuln.yml: a push/PR-only gate has only the
+# coverage of this repository's own activity, and an advisory can become
+# reachable through a dependency this repo never touched. Daily rather than
+# weekly because the vulnerability database updates on business days.
+#
+# The cron time is a request, not an appointment, and a disabled cron reports
+# nothing rather than failing (GitHub turns scheduled workflows off after 60
+# days without repository activity) — hence workflow_dispatch too, and hence
+# this comment: silence on this lane is not green.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  vuln:
+    name: govulncheck, judged by vulngate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # From go.mod, not a hardcoded version: the declared floor is what a
+      # consumer running `go install` with GOTOOLCHAIN=local actually
+      # honours, so it is the version this question is about.
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      - run: go version
+
+      # No `set -o pipefail`, deliberately: govulncheck exits non-zero over
+      # findings it decided this module does not call, and zero over some it
+      # has — which is the whole reason vulngate exists. An unread scan is
+      # caught by the emptiness check below and by vulngate itself.
+      #
+      # @latest for the judge, not a pin: a pin inside a `run:` block is read
+      # by no dependency manager and rots in silence, and for a judge whose
+      # whole value is knowing today's rules, newest is correct, not a
+      # convenience.
+      - name: govulncheck, judged by vulngate
+        run: |
+          set -eu
+          go install golang.org/x/vuln/cmd/govulncheck@latest
+          go install github.com/go-fleettools/fleettools/cmd/vulngate@latest
+          BIN="$(go env GOPATH)/bin"
+          "$BIN/govulncheck" -format json ./... > /tmp/vuln.json || true
+          test -s /tmp/vuln.json || { echo "::error::govulncheck wrote nothing at all"; exit 1; }
+          "$BIN/vulngate" --go "$(go env GOVERSION)" /tmp/vuln.json
