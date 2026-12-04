@@ -5,9 +5,9 @@ go 1.27.4
 require (
 	github.com/go-webengine/browserproxy v0.3.0
 	github.com/go-widgets/mvvm v0.15.0
-	github.com/go-widgets/painter v0.21.0
-	github.com/go-widgets/toolkit v0.407.0
-	github.com/go-widgets/window v0.110.2
+	github.com/go-widgets/painter v0.22.0
+	github.com/go-widgets/toolkit v0.418.0
+	github.com/go-widgets/window v0.113.0
 )
 
 require (
