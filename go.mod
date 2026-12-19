@@ -6,7 +6,7 @@ require (
 	github.com/go-webengine/browserproxy v0.3.1
 	github.com/go-widgets/mvvm v0.15.0
 	github.com/go-widgets/painter v0.22.0
-	github.com/go-widgets/toolkit v0.423.0
+	github.com/go-widgets/toolkit v0.437.0
 	github.com/go-widgets/window v0.113.0
 )
 
@@ -22,7 +22,7 @@ require (
 	github.com/go-browserhttp/browserhttp v0.2.0 // indirect
 	github.com/go-crdt/crdt v0.59.0 // indirect
 	github.com/go-freedesktop/x11 v0.3.0 // indirect
-	github.com/go-gfx/gfx v0.44.0 // indirect
+	github.com/go-gfx/gfx v0.45.0 // indirect
 	github.com/go-gfx/gpu2d v0.11.0 // indirect
 	github.com/go-gfx/oksvg v0.4.0 // indirect
 	github.com/go-gfx/vulkan v0.2.1 // indirect
