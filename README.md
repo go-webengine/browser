@@ -30,7 +30,7 @@ go build .
 ./browser
 ```
 
-Requires Go ≥ 1.27.4 (see `go.mod`). `CGO_ENABLED=0` works on every platform
+Requires Go ≥ 1.27.5 (see `go.mod`). `CGO_ENABLED=0` works on every platform
 go-widgets/window supports: the macOS back-end is pure Go, via
 go-macos/objc over purego, not cgo.
 
