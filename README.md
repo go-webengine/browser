@@ -67,5 +67,5 @@ the loading spinner, only while something is actually animating.
 Built and verified by automated tests (fake-session unit tests covering
 navigate/back/forward/click/scroll/resize/reload, and tab-strip
 add/close/select bookkeeping) plus a manual run of the compiled binary.
-Full branding, landing page and docs-site entries are a tracked fast-follow,
-not a blocker for this first version.
+
+Documentation for the whole stack: <https://go-webengine.github.io/docs/>.
