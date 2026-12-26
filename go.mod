@@ -4,10 +4,10 @@ go 1.27.5
 
 require (
 	github.com/go-webengine/browserproxy v0.3.1
-	github.com/go-widgets/mvvm v0.15.0
-	github.com/go-widgets/painter v0.22.0
-	github.com/go-widgets/toolkit v0.423.0
-	github.com/go-widgets/window v0.113.0
+	github.com/go-widgets/mvvm v0.16.0
+	github.com/go-widgets/painter v0.25.0
+	github.com/go-widgets/toolkit v0.454.0
+	github.com/go-widgets/window v0.115.0
 )
 
 require (
@@ -22,10 +22,10 @@ require (
 	github.com/go-browserhttp/browserhttp v0.2.0 // indirect
 	github.com/go-crdt/crdt v0.59.0 // indirect
 	github.com/go-freedesktop/x11 v0.3.0 // indirect
-	github.com/go-gfx/gfx v0.44.0 // indirect
-	github.com/go-gfx/gpu2d v0.11.0 // indirect
+	github.com/go-gfx/gfx v0.45.1 // indirect
+	github.com/go-gfx/gpu2d v0.12.1 // indirect
 	github.com/go-gfx/oksvg v0.4.0 // indirect
-	github.com/go-gfx/vulkan v0.2.1 // indirect
+	github.com/go-gfx/vulkan v0.3.0 // indirect
 	github.com/go-gfx/wgsl v0.9.0 // indirect
 	github.com/go-gtk/gtk4 v0.16.0 // indirect
 	github.com/go-images/gif v0.2.0 // indirect
@@ -39,11 +39,11 @@ require (
 	github.com/go-mswin/d3d11 v0.3.0 // indirect
 	github.com/go-mswin/win32 v0.8.0 // indirect
 	github.com/go-opentype/fonts v0.14.0 // indirect
-	github.com/go-opentype/opentype v0.21.1 // indirect
+	github.com/go-opentype/opentype v0.27.0 // indirect
 	github.com/go-opentype/shape v0.7.0 // indirect
 	github.com/go-richdoc/richdoc v0.7.0 // indirect
 	github.com/go-simd/boxfilter v0.2.0 // indirect
-	github.com/go-simd/floats v0.44.0 // indirect
+	github.com/go-simd/floats v0.44.1 // indirect
 	github.com/go-simd/highway v0.0.14 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.4+incompatible // indirect
 	github.com/go-typeset/bidi v0.3.1 // indirect
@@ -52,9 +52,9 @@ require (
 	github.com/go-widgets/android v0.16.0 // indirect
 	github.com/go-widgets/gpupainter v0.4.0 // indirect
 	github.com/go-widgets/textinput v0.1.1 // indirect
-	github.com/go-widgets/tray v0.17.0 // indirect
+	github.com/go-widgets/tray v0.18.1 // indirect
 	github.com/go-widgets/vcs v0.1.0 // indirect
-	github.com/go-widgets/webcanvas v0.14.1 // indirect
+	github.com/go-widgets/webcanvas v0.17.1 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
 	github.com/google/pprof v0.0.0-20240727154555-813a5fbdbec8 // indirect
 	github.com/grpc-transports/websocket v0.4.0 // indirect
